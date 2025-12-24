@@ -19,3 +19,9 @@
 
 Done!
 Student: <Ishita>
+## Contributors
+
+- Ishita Malhotra
+
+
+
