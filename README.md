@@ -17,5 +17,5 @@
    * **AI**: Create `main.py`, `services/kurse_engine.py`.
    
 
-
-
+Done!
+Student: <Ishita>
