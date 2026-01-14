@@ -7,6 +7,7 @@
     "dev": "node --watch index.js"
   },
   "dependencies": {
+    "@prisma/client": "^5.17.0",
     "axios": "^1.13.2",
     "bcryptjs": "^3.0.3",
     "cors": "^2.8.5",
@@ -16,5 +17,8 @@
     "multer": "^2.0.2",
     "mysql2": "^3.16.0",
     "sequelize": "^6.37.7"
+  },
+  "devDependencies": {
+    "prisma": "^5.17.0"
   }
 }
