@@ -2,7 +2,7 @@ const express = require('express');
 const router = express.Router();
 const bcrypt = require('bcrypt');
 const jwt = require('jsonwebtoken');
-const prisma = require('../config/prisma'); 
+const prisma = require('../config/prisma');
 
 router.post('/register', async (req, res) => {
     try {
@@ -22,7 +22,7 @@ router.post('/register', async (req, res) => {
             data: {
                 email,
                 password: hashedPassword,
-                role: role || 'student' // Defaulting to student if not specified
+                role: role || 'student'
             }
         });
 
@@ -44,8 +44,8 @@ router.post('/login', async (req, res) => {
         if (!isMatch) return res.status(401).json({ message: "Invalid email or password" });
 
         const token = jwt.sign(
-            { id: user.id, role: user.role }, 
-            process.env.JWT_SECRET, 
+            { id: user.id, role: user.role },
+            process.env.JWT_SECRET,
             { expiresIn: '2h' }
         );
 
